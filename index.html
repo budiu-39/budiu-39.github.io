@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Junyu Zhang</title>
+  <meta name="description" content="Junyu Zhang — Master's student working on humanoid–object interaction control.">
+  <link rel="icon" href="images/avatar.jpg">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #222222;
+      --muted: #666666;
+      --line: #e5e5e5;
+      --link: #1a5fb4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161616;
+        --text: #e6e6e6;
+        --muted: #9a9a9a;
+        --line: #2e2e2e;
+        --link: #78aeed;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 56px 20px 40px;
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 40px;
+    }
+    header img {
+      width: 128px;
+      height: 128px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    h1 { margin: 0 0 4px; font-size: 30px; font-weight: 600; }
+    .subtitle { margin: 0 0 8px; color: var(--muted); }
+    .links a { margin-right: 14px; }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+    }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 6px; }
+    .date { color: var(--muted); white-space: nowrap; }
+
+    footer {
+      margin-top: 56px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 520px) {
+      header { flex-direction: column; text-align: center; gap: 16px; }
+      .links a { margin: 0 7px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="images/avatar.jpg" alt="Junyu Zhang">
+      <div>
+        <h1>Junyu Zhang</h1>
+        <p class="subtitle">Master's Student · University of Tübingen</p>
+        <div class="links">
+          <a href="https://github.com/budiu-39">GitHub</a>
+          <!-- <a href="mailto:you@example.com">Email</a> -->
+          <!-- <a href="https://scholar.google.com/">Google Scholar</a> -->
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>I'm a master's student at the University of Tübingen. My research interest is humanoid control, especially learning universal humanoid–object interaction from imperfect human demonstrations.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li>M.S., University of Tübingen, Germany <span class="date">· 2023.10 – present</span></li>
+        <li>B.S., Southeast University, China <span class="date">· 2019.08 – 2023.06</span></li>
+      </ul>
+    </section>
+
+
+    <!-- 有论文后，去掉下面这一段的注释并照格式填写
+    <section>
+      <h2>Publications</h2>
+      <ul>
+        <li>
+          <strong>Paper Title</strong><br>
+          Junyu Zhang, Co-author, ...<br>
+          <em>Conference / Journal</em>, 2025 · <a href="#">[PDF]</a> <a href="#">[Code]</a>
+        </li>
+      </ul>
+    </section>
+    -->
+
+    <footer>© 2026 Junyu Zhang</footer>
+  </main>
+</body>
+</html>
