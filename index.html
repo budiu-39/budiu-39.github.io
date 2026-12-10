@@ -69,6 +69,25 @@
     li { margin-bottom: 6px; }
     .date { color: var(--muted); white-space: nowrap; }
 
+    .project {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 24px;
+    }
+    .project video {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 8px;
+      background: var(--line);
+      display: block;
+    }
+    .project h3 { margin: 0 0 2px; font-size: 16px; font-weight: 600; line-height: 1.4; }
+    .project .meta { margin: 0 0 6px; color: var(--muted); font-size: 14px; }
+    .project p { margin: 0 0 4px; }
+
     footer {
       margin-top: 56px;
       color: var(--muted);
@@ -77,6 +96,7 @@
 
     @media (max-width: 520px) {
       header { flex-direction: column; text-align: center; gap: 16px; }
+      .project { grid-template-columns: 1fr; gap: 10px; }
       .links { justify-content: center; }
     }
   </style>
@@ -118,6 +138,28 @@
       </ul>
     </section>
 
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <video src="videos/videoskills.mp4" poster="videos/videoskills.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Unitree G1 learning to dance from a video"></video>
+        <div>
+          <h3>VideoSkills</h3>
+          <p class="meta">Master's semester project · 2025</p>
+          <p>An end-to-end pipeline that turns human motion videos into controllers for simulated humanoids and the Unitree G1.</p>
+          <a href="https://github.com/budiu-39/VideoSkills">[Code]</a>
+        </div>
+      </div>
+      <div class="project">
+        <video src="videos/interaction_amp.mp4" poster="videos/interaction_amp.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Simulated characters walking up stepped platforms"></video>
+        <div>
+          <h3>interaction_AMP</h3>
+          <p class="meta">Bachelor's thesis · 2023</p>
+          <p>Physically-based human–object interaction motion generation with adversarial imitation learning, built on AMP.</p>
+          <a href="https://github.com/budiu-39/interaction_AMP">[Code]</a>
+        </div>
+      </div>
+    </section>
 
     <!-- 有论文后，去掉下面这一段的注释并照格式填写
     <section>
